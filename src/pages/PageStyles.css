@@ -1,0 +1,36 @@
+.home-page {
+  background: url('https://images.unsplash.com/photo-1517694712248-9008000d6267?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80') no-repeat center center/cover;
+}
+
+.about-page-container {
+  /* Removed background image */
+  min-height: 100vh;
+  padding-top: 80px;
+}
+
+.about-text-content p,
+.about-text-content li {
+  line-height: 1.8; /* Increased line spacing */
+}
+
+.about-page {
+  /* This class might still be used for other background aspects if needed, 
+     but the primary background is now handled by .about-page-container */
+}
+
+.services-page {
+  background: url('https://images.unsplash.com/photo-1517694712248-9008000d6267?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80') no-repeat center center/cover;
+}
+
+.gallery-page {
+  background: url('https://images.unsplash.com/photo-1517694712248-9008000d6267?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80') no-repeat center center/cover;
+}
+
+.contact-page {
+  background: url('https://images.unsplash.com/photo-1517694712248-9008000d6267?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80') no-repeat center center/cover;
+}
+
+.page-container {
+  min-height: 100vh;
+  padding-top: 80px; /* Adjust for navbar height */
+}
